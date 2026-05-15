@@ -2,13 +2,13 @@
 
 `Denzel.Resume` is a small PowerShell 7+ resume engine that keeps resume content in YAML and exposes it through clean command-line commands.
 
-This repository is GitHub-ready placeholder content. The included resume data is fictional. Replace the sample name, contact details, education, experience, projects, links, and summaries before using it as your own.
+This repository is GitHub-ready placeholder content. The included resume data is fictional. Replace the sample name, education, experience, etc. before using it as your own.
 
 ## What this does
 
 The module reads `Data/resume.yaml`, validates the expected shape, returns resume sections as PowerShell objects, supports simple search/filtering, and exports the resume to Markdown.
 
-It is intentionally simple. There is no web app, PDF generator, DOCX generator, API, remote sync, or AI tailoring in this MVP.
+It is intentionally simple. There is no web app, PDF generator, DOCX generator, API, remote sync, or AI tailoring in this.
 
 ## Project structure
 
@@ -167,20 +167,6 @@ Before publishing:
 5. Optionally run `Invoke-ScriptAnalyzer -Path . -Recurse`.
 6. Confirm no private contact details or secrets are committed.
 
-## MVP limitations
-
-This project intentionally does not include:
-
-- JSON support
-- PDF export
-- DOCX export
-- HTML export
-- TUI
-- API hosting
-- remote sync
-- AI tailoring
-- automatic dependency installation
-- direct YamlDotNet loading
-- custom YAML parsing
+## Notes
 
 The goal is a small, readable, GitHub-friendly PowerShell module that demonstrates data modeling, PowerShell module structure, validation, search, and Markdown export.
