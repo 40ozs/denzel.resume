@@ -1,0 +1,200 @@
+# Fictional placeholder resume data for public GitHub examples.
+# Replace every field with your real information before personal use.
+metadata:
+  schemaVersion: "1.0.0"
+  updated: "2026-05-14"
+
+profile:
+  name: "Jordan Mercer"
+  headline: "Infrastructure Automation Engineer"
+  location: "Chicago, Illinois"
+  email: "jordan.mercer@example.com"
+  website: "https://example.dev"
+  linkedin: "https://linkedin.com/in/example-profile"
+  github: "https://github.com/example-user"
+  summary: >
+    Infrastructure and automation engineer focused on endpoint management,
+    cloud operations, scripting, observability, and practical developer tooling.
+
+experience:
+  - company: "Northwind Systems"
+    title: "Senior Infrastructure Engineer"
+    location: "Remote"
+    startDate: "2023-01"
+    endDate: ""
+    current: true
+    summary: >
+      Leads automation and infrastructure modernization projects across cloud,
+      endpoint, and identity platforms.
+    highlights:
+      - "Built reusable PowerShell automation workflows for infrastructure operations."
+      - "Implemented centralized logging and monitoring improvements."
+      - "Reduced manual onboarding effort through endpoint automation tooling."
+    technologies:
+      - "PowerShell"
+      - "Azure"
+      - "Intune"
+      - "Microsoft 365"
+      - "Grafana"
+      - "Prometheus"
+
+  - company: "Pine Harbor Technologies"
+    title: "Systems Administrator"
+    location: "Hybrid"
+    startDate: "2020-04"
+    endDate: "2022-12"
+    current: false
+    summary: >
+      Managed Windows infrastructure, virtualization, endpoint management,
+      and internal automation projects.
+    highlights:
+      - "Supported enterprise endpoint deployment and compliance workflows."
+      - "Automated recurring administration tasks using PowerShell."
+      - "Improved documentation and operational troubleshooting procedures."
+    technologies:
+      - "Windows Server"
+      - "Active Directory"
+      - "SCCM"
+      - "PowerShell"
+      - "VMware"
+
+skills:
+  - category: "Automation"
+    items:
+      - "PowerShell"
+      - "Python"
+      - "REST APIs"
+      - "Git"
+      - "Pester"
+  - category: "Cloud and Identity"
+    items:
+      - "Azure"
+      - "Microsoft 365"
+      - "Entra ID"
+      - "Okta"
+      - "AWS"
+  - category: "Infrastructure"
+    items:
+      - "Windows Server"
+      - "VMware"
+      - "Docker"
+      - "Grafana"
+      - "Prometheus"
+
+projects:
+  - name: "CloudShortcuts"
+    summary: "PowerShell module for navigating cloud administration portals with searchable shortcuts."
+    tags:
+      - "PowerShell"
+      - "Cloud Admin"
+      - "CLI"
+    highlights:
+      - "Built a shortcut catalog for faster cloud portal navigation."
+      - "Added alias and search workflows for interactive discovery."
+      - "Implemented browser-launching commands with WhatIf support."
+    technologies:
+      - "PowerShell"
+      - "Pester"
+      - "JSON"
+    url: "https://github.com/example/cloudshortcuts"
+
+  - name: "CodeSigningTools"
+    summary: "PowerShell module for local Authenticode signing, trust setup, and signature reporting."
+    tags:
+      - "PowerShell"
+      - "Security"
+      - "Code Signing"
+    highlights:
+      - "Created workflows for certificate discovery, signing, verification, and reporting."
+      - "Added project-wide signature validation with CSV and JSON reporting support."
+      - "Documented safe local-development practices for certificate trust management."
+    technologies:
+      - "PowerShell"
+      - "Authenticode"
+      - "CSV"
+      - "JSON"
+    url: "https://github.com/example/codesigningtools"
+
+  - name: "Terminal Portfolio Site"
+    summary: "Terminal-inspired personal site using React, Vite, and command-style navigation."
+    tags:
+      - "React"
+      - "Vite"
+      - "Terminal UI"
+    highlights:
+      - "Built keyboard-first navigation with searchable command tables."
+      - "Organized content using structured JSON files for projects, posts, and profile data."
+      - "Configured static deployment routing for Apache and cPanel hosting."
+    technologies:
+      - "React"
+      - "Vite"
+      - "JavaScript"
+      - "CSS"
+    url: "https://github.com/example/terminal-portfolio"
+
+  - name: "Posting Watcher"
+    summary: "FastAPI MVP for monitoring new postings and emailing subscribers about matching results."
+    tags:
+      - "FastAPI"
+      - "Docker"
+      - "Automation"
+    highlights:
+      - "Built a FastAPI service with scheduled polling and email notification workflows."
+      - "Containerized the app with Docker Compose and a Caddy reverse proxy."
+      - "Persisted app state in SQLite using a Docker named volume."
+    technologies:
+      - "Python"
+      - "FastAPI"
+      - "Docker"
+      - "Caddy"
+      - "SQLite"
+    url: "https://github.com/example/posting-watcher"
+
+  - name: "Move Items To Root"
+    summary: "Python CLI for filesystem indexing, duplicate detection, and audio-aware similarity analysis."
+    tags:
+      - "Python"
+      - "Filesystem"
+      - "Audio"
+    highlights:
+      - "Implemented incremental filesystem scanning with SQLite-backed metadata caching."
+      - "Added SHA256 duplicate detection with cached fingerprint reuse."
+      - "Built audio similarity search workflows using feature extraction and threshold-based retrieval."
+    technologies:
+      - "Python"
+      - "SQLite"
+      - "Rich"
+      - "Librosa"
+      - "NumPy"
+    url: "https://github.com/example/move-items-to-root"
+
+education:
+  - institution: "Great Lakes University"
+    degree: "Master of Science"
+    field: "Information Systems"
+    startDate: "2026-08"
+    endDate: "2028-05"
+    notes:
+      - "Fictional graduate program used as placeholder content."
+
+  - institution: "Riverside State College"
+    degree: "Bachelor of Arts"
+    field: "Technology and Society"
+    startDate: "2016-08"
+    endDate: "2020-05"
+    notes:
+      - "Fictional undergraduate program used as placeholder content."
+
+researchInterests:
+  - name: "Workplace Technology"
+    summary: "Interest in how enterprise systems shape privacy, productivity, and accountability."
+    tags:
+      - "Privacy"
+      - "Data Governance"
+      - "Workplace Systems"
+  - name: "Infrastructure Automation"
+    summary: "Interest in repeatable infrastructure operations, policy-aware automation, and human-centered tooling."
+    tags:
+      - "Automation"
+      - "Operations"
+      - "Developer Tools"
