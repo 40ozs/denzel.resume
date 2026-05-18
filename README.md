@@ -156,16 +156,6 @@ Invoke-Pester .\Tests -Output Detailed
 
 Some dependency-related tests may require the real bundled `powershell-yaml` files to be present.
 
-## GitHub cleanup checklist
-
-Before publishing:
-
-1. Replace every fictional value in `Data/resume.yaml`.
-2. Replace placeholder repository URLs.
-3. Copy the real `powershell-yaml` files into `Dependencies/powershell-yaml/`.
-4. Run `Invoke-Pester .\Tests -Output Detailed`.
-5. Optionally run `Invoke-ScriptAnalyzer -Path . -Recurse`.
-6. Confirm no private contact details or secrets are committed.
 
 ## Notes
 
